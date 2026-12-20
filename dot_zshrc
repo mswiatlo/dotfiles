@@ -215,3 +215,7 @@ SPACESHIP_RPROMPT_ORDER=(
 )
 
 
+
+# Claude Code (native installer) and other user tools
+export PATH="$HOME/.local/bin:$PATH"
+alias mvim='/Applications/MacVim.app/Contents/MacOS/Vim -g'
