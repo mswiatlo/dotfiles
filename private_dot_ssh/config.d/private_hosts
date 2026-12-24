@@ -1,0 +1,14 @@
+# Hosts shared across machines (managed by chezmoi, included from ~/.ssh/config).
+# Private or machine-specific hosts stay in ~/.ssh/config itself.
+
+Host uchicago
+    HostName login01.af.uchicago.edu
+    User mswiatlo
+    ForwardAgent yes
+    IdentityFile ~/.ssh/id_ed25519
+
+# Reachable only on-site or over the TRIUMF VPN
+Host isabel2
+    HostName isabel2.triumf.ca
+    User mswiatlo
+    IdentityFile ~/.ssh/id_ed25519
